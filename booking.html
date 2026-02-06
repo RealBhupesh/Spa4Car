@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book Now — SPA 4 CARS | Schedule Your Spa Day</title>
+  <meta name="description" content="Book your premium car detailing, ceramic coating, or window tinting appointment in 3 easy steps. Spa-level care for your vehicle.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker__track">
+      <span class="ticker__item">Complimentary wax with ceramic coating</span>
+      <span class="ticker__item">Book online in 60 seconds</span>
+      <span class="ticker__item">Open 7 days a week</span>
+      <span class="ticker__item">Certified luxury care</span>
+      <span class="ticker__item">Certified detailing professionals</span>
+      <span class="ticker__item">Premium coatings only</span>
+      <span class="ticker__item">New location coming soon</span>
+      <span class="ticker__item">Gift cards available</span>
+      <span class="ticker__item">Complimentary wax with ceramic coating</span>
+      <span class="ticker__item">Book online in 60 seconds</span>
+      <span class="ticker__item">Open 7 days a week</span>
+      <span class="ticker__item">Certified luxury care</span>
+      <span class="ticker__item">Certified detailing professionals</span>
+      <span class="ticker__item">Premium coatings only</span>
+      <span class="ticker__item">New location coming soon</span>
+      <span class="ticker__item">Gift cards available</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo">Spa <em>4</em> Cars</a>
+      <nav class="nav">
+        <a href="services.html" class="nav__link">Services</a>
+        <a href="gallery.html" class="nav__link">Gallery</a>
+        <a href="fleet.html" class="nav__link">Fleet</a>
+        <a href="gift-cards.html" class="nav__link">Gift Cards</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="faq.html" class="nav__link">FAQ</a>
+      </nav>
+      <a href="booking.html" class="header__cta">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="fleet.html">Fleet</a>
+    <a href="gift-cards.html">Gift Cards</a>
+    <a href="booking.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="faq.html">FAQ</a>
+  </div>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="page-hero__eyebrow">Booking</p>
+      <h1 class="page-hero__title">Book Your<br>Spa Day.</h1>
+      <p class="page-hero__subtitle">Three simple steps to schedule your vehicle's next spa session. Pick a service, choose your time, and leave the rest to us.</p>
+    </div>
+  </section>
+
+  <!-- ===== BOOKING FORM ===== -->
+  <section class="section">
+    <div class="container container--sm">
+
+      <!-- Step Indicators -->
+      <div class="booking-steps reveal">
+        <div class="booking-step active">
+          <div class="booking-step__number">1</div>
+          <span class="booking-step__label">Choose Service</span>
+        </div>
+        <div class="booking-step">
+          <div class="booking-step__number">2</div>
+          <span class="booking-step__label">Date &amp; Time</span>
+        </div>
+        <div class="booking-step">
+          <div class="booking-step__number">3</div>
+          <span class="booking-step__label">Your Details</span>
+        </div>
+      </div>
+
+      <!-- ====== STEP 1: Choose Service ====== -->
+      <div class="booking-step-panel reveal">
+
+        <!-- Packages -->
+        <div class="form-group">
+          <label class="form-label">Select a Package</label>
+          <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 8px;">
+            <label style="display: flex; align-items: flex-start; gap: 14px; padding: 20px; border: 1px solid var(--border); cursor: pointer; transition: background 0.3s;">
+              <input type="radio" name="service" value="refresh" style="accent-color: var(--gold); margin-top: 3px; width: 16px; height: 16px; flex-shrink: 0;">
+              <div>
+                <strong style="color: var(--text); font-size: 0.9rem;">Refresh Package</strong>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; line-height: 1.65;">Quick premium clean — exterior wash, interior vacuum, windows, tires. ~1.5 hours.</p>
+                <span style="font-size: 0.72rem; font-weight: 500; color: var(--gold-dark); letter-spacing: 0.1em; margin-top: 6px; display: inline-block;">CONTACT FOR PRICING</span>
+              </div>
+            </label>
+            <label style="display: flex; align-items: flex-start; gap: 14px; padding: 20px; border: 1px solid var(--border); cursor: pointer; transition: background 0.3s; background: var(--bg);">
+              <input type="radio" name="service" value="signature" style="accent-color: var(--gold); margin-top: 3px; width: 16px; height: 16px; flex-shrink: 0;">
+              <div>
+                <strong style="color: var(--text); font-size: 0.9rem;">Signature Detail <span style="font-size: 0.55rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--gold); border: 1px solid var(--gold-light); padding: 2px 8px; margin-left: 8px; vertical-align: middle;">Most Popular</span></strong>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; line-height: 1.65;">Full inside-out treatment — clay bar, polish, leather conditioning, sealant. ~3–4 hours.</p>
+                <span style="font-size: 0.72rem; font-weight: 500; color: var(--gold-dark); letter-spacing: 0.1em; margin-top: 6px; display: inline-block;">CONTACT FOR PRICING</span>
+              </div>
+            </label>
+            <label style="display: flex; align-items: flex-start; gap: 14px; padding: 20px; border: 1px solid var(--border); cursor: pointer; transition: background 0.3s;">
+              <input type="radio" name="service" value="ultimate" style="accent-color: var(--gold); margin-top: 3px; width: 16px; height: 16px; flex-shrink: 0;">
+              <div>
+                <strong style="color: var(--text); font-size: 0.9rem;">Ultimate Protection</strong>
+                <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 4px; line-height: 1.65;">Ceramic coating + multi-stage correction. Maximum armor, maximum gloss. ~6–8 hours.</p>
+                <span style="font-size: 0.72rem; font-weight: 500; color: var(--gold-dark); letter-spacing: 0.1em; margin-top: 6px; display: inline-block;">CONTACT FOR PRICING</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <div class="divider" style="margin: 32px 0;"></div>
+
+        <!-- Individual Services -->
+        <div class="form-group">
+          <label class="form-label">Or Choose an Individual Service</label>
+          <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 8px;">
+            <label style="display: flex; align-items: center; gap: 14px; padding: 16px 20px; border: 1px solid var(--border); cursor: pointer; transition: background 0.3s;">
+              <input type="radio" name="service" value="complete-detail" style="accent-color: var(--gold); width: 16px; height: 16px; flex-shrink: 0;">
+              <span style="flex: 1; font-size: 0.85rem; color: var(--text);">Complete Detailing (Interior + Exterior)</span>
+              <span style="font-size: 0.68rem; font-weight: 500; color: var(--text-muted); letter-spacing: 0.1em;">CONTACT FOR QUOTE</span>
+            </label>
+            <label style="display: flex; align-items: center; gap: 14px; padding: 16px 20px; border: 1px solid var(--border); cursor: pointer; transition: background 0.3s;">
+              <input type="radio" name="service" value="interior-detail" style="accent-color: var(--gold); width: 16px; height: 16px; flex-shrink: 0;">
+              <span style="flex: 1; font-size: 0.85rem; color: var(--text);">Interior Detailing Only</span>
+              <span style="font-size: 0.68rem; font-weight: 500; color: var(--text-muted); letter-spacing: 0.1em;">CONTACT FOR QUOTE</span>
+            </label>
+            <label style="display: flex; align-items: center; gap: 14px; padding: 16px 20px; border: 1px solid var(--border); cursor: pointer; transition: background 0.3s;">
+              <input type="radio" name="service" value="exterior-detail" style="accent-color: var(--gold); width: 16px; height: 16px; flex-shrink: 0;">
+              <span style="flex: 1; font-size: 0.85rem; color: var(--text);">Exterior Detailing Only</span>
+              <span style="font-size: 0.68rem; font-weight: 500; color: var(--text-muted); letter-spacing: 0.1em;">CONTACT FOR QUOTE</span>
+            </label>
+            <label style="display: flex; align-items: center; gap: 14px; padding: 16px 20px; border: 1px solid var(--border); cursor: pointer; transition: background 0.3s;">
+              <input type="radio" name="service" value="ceramic" style="accent-color: var(--gold); width: 16px; height: 16px; flex-shrink: 0;">
+              <span style="flex: 1; font-size: 0.85rem; color: var(--text);">Ceramic Coating</span>
+              <span style="font-size: 0.68rem; font-weight: 500; color: var(--text-muted); letter-spacing: 0.1em;">CONTACT FOR QUOTE</span>
+            </label>
+            <label style="display: flex; align-items: center; gap: 14px; padding: 16px 20px; border: 1px solid var(--border); cursor: pointer; transition: background 0.3s;">
+              <input type="radio" name="service" value="tint" style="accent-color: var(--gold); width: 16px; height: 16px; flex-shrink: 0;">
+              <span style="flex: 1; font-size: 0.85rem; color: var(--text);">Window Tinting</span>
+              <span style="font-size: 0.68rem; font-weight: 500; color: var(--text-muted); letter-spacing: 0.1em;">CONTACT FOR QUOTE</span>
+            </label>
+          </div>
+        </div>
+
+        <div style="margin-top: 40px; display: flex; justify-content: flex-end;">
+          <button class="btn btn--fill" data-booking-next><span>Continue to Schedule</span></button>
+        </div>
+      </div>
+
+      <!-- ====== STEP 2: Date & Time ====== -->
+      <div class="booking-step-panel reveal" style="display: none;">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Preferred Date</label>
+            <input type="date" class="form-input" id="bookingDate">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Preferred Time</label>
+            <select class="form-select" id="bookingTime">
+              <option value="">Select a time</option>
+              <option value="8:00">8:00 AM</option>
+              <option value="9:00">9:00 AM</option>
+              <option value="10:00">10:00 AM</option>
+              <option value="11:00">11:00 AM</option>
+              <option value="12:00">12:00 PM</option>
+              <option value="13:00">1:00 PM</option>
+              <option value="14:00">2:00 PM</option>
+              <option value="15:00">3:00 PM</option>
+              <option value="16:00">4:00 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="divider" style="margin: 32px 0;"></div>
+
+        <h4 style="font-family: var(--font-serif); font-size: 1.2rem; font-weight: 400; color: var(--text); margin-bottom: 24px;">Vehicle Details</h4>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Vehicle Year</label>
+            <input type="text" class="form-input" placeholder="e.g. 2024">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Make &amp; Model</label>
+            <input type="text" class="form-input" placeholder="e.g. BMW M4">
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Colour</label>
+            <input type="text" class="form-input" placeholder="e.g. Black Sapphire">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Vehicle Size</label>
+            <select class="form-select">
+              <option value="">Select size</option>
+              <option>Sedan / Coupe</option>
+              <option>SUV / Crossover</option>
+              <option>Truck / Full-Size</option>
+              <option>Van / Minivan</option>
+              <option>Sports / Exotic</option>
+            </select>
+          </div>
+        </div>
+
+        <div style="margin-top: 40px; display: flex; justify-content: space-between;">
+          <button class="btn" data-booking-back><span>Back</span></button>
+          <button class="btn btn--fill" data-booking-next><span>Continue to Details</span></button>
+        </div>
+      </div>
+
+      <!-- ====== STEP 3: Your Details ====== -->
+      <div class="booking-step-panel reveal" style="display: none;">
+
+        <div class="form-row">
+          <div class="form-group">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-input" placeholder="Titi">
+          </div>
+          <div class="form-group">
+            <label class="form-label">Phone Number</label>
+            <input type="tel" class="form-input" placeholder="(555) 123-4567">
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Email Address</label>
+          <input type="email" class="form-input" placeholder="john@email.com">
+        </div>
+
+        <div class="form-group">
+          <label class="form-label">Special Notes <span style="color: var(--text-muted); font-weight: 400; letter-spacing: 0.05em;">(optional)</span></label>
+          <textarea class="form-textarea" placeholder="Any specific concerns, areas of focus, existing damage, or questions you'd like us to know about..."></textarea>
+        </div>
+
+        <div class="divider" style="margin: 32px 0;"></div>
+
+        <div class="form-group">
+          <label class="form-label">Add-ons <span style="color: var(--text-muted); font-weight: 400; letter-spacing: 0.05em;">(optional)</span></label>
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 8px;">
+            <label class="form-checkbox"><input type="checkbox"> Odor Removal / Deodorizing</label>
+            <label class="form-checkbox"><input type="checkbox"> Pet Hair Removal</label>
+            <label class="form-checkbox"><input type="checkbox"> Heavy Stain Removal</label>
+            <label class="form-checkbox"><input type="checkbox"> Engine Bay Cleaning</label>
+            <label class="form-checkbox"><input type="checkbox"> Headlight Restoration</label>
+            <label class="form-checkbox"><input type="checkbox"> Wheel &amp; Tire Detailing Upgrade</label>
+          </div>
+        </div>
+
+        <div style="margin-top: 40px; display: flex; justify-content: space-between;">
+          <button class="btn" data-booking-back><span>Back</span></button>
+          <button class="btn btn--fill" onclick="document.getElementById('bookingConfirmation').style.display='block'; this.closest('.booking-step-panel').style.display='none'; document.querySelector('.booking-steps').style.display='none'; window.scrollTo({top: document.querySelector('.page-hero').offsetHeight, behavior:'smooth'});">
+            <span>Confirm Booking</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- ====== CONFIRMATION ====== -->
+      <div id="bookingConfirmation" style="display: none;">
+        <div style="text-align: center; padding: clamp(48px, 6vw, 80px) 0;">
+          <div style="width: 72px; height: 72px; margin: 0 auto 28px; border: 1px solid var(--gold); display: flex; align-items: center; justify-content: center; font-family: var(--font-serif); font-size: 1.8rem; color: var(--gold);">&#10003;</div>
+          <h2 style="font-family: var(--font-serif); font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 300; color: var(--text); margin-bottom: 16px;">Booking Request Sent</h2>
+          <p style="color: var(--text-muted); font-size: 0.9rem; line-height: 1.8; max-width: 480px; margin: 0 auto 40px;">Thank you. We'll confirm your appointment within 2 hours via email and phone. Please check your inbox for details.</p>
+
+          <div style="background: var(--bg); border: 1px solid var(--border); padding: clamp(24px, 3vw, 40px); text-align: left; max-width: 520px; margin: 0 auto 40px;">
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px;">Prep Instructions</h4>
+            <ul>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">&#9670;</span> Remove all personal valuables from the vehicle</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">&#9670;</span> Arrive 10 minutes before your appointment</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">&#9670;</span> Let us know about any existing damage or concerns</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">&#9670;</span> Ensure the gas tank is at least &frac14; full</li>
+            </ul>
+          </div>
+
+          <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+            <a href="index.html" class="btn"><span>Back to Home</span></a>
+            <a href="tel:+15551234567" class="btn btn--fill"><span>Call / Text Us</span></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== BOOKING FAQ ===== -->
+  <section class="section section--cream">
+    <div class="container container--sm">
+      <div class="section__header reveal">
+        <span class="eyebrow">Common Questions</span>
+        <h2 class="section__title">Booking FAQ</h2>
+        <p class="section__subtitle">Everything you need to know before your appointment.</p>
+      </div>
+
+      <div class="faq-list reveal">
+        <div class="faq-item">
+          <button class="faq-question">
+            How long does each service take?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer__inner">Service times vary by package: Refresh takes approximately 1.5 hours, Signature Detail runs 3–4 hours, and Ultimate Protection takes 6–8 hours. Ceramic coatings may require 1–3 days due to curing times. We'll confirm the exact timeline when we confirm your booking.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            What is your cancellation policy?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer__inner">Free cancellation up to 24 hours before your scheduled appointment. Cancellations made within 24 hours may incur a $25 fee. No-shows are charged 50% of the service price. We understand plans change — just give us a heads-up.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Do I need to drop off my car or can you pick it up?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer__inner">All services are performed at our facility to ensure the best results in a controlled environment. For longer services like ceramic coatings, we can arrange pickup and drop-off within a 15-mile radius for an additional fee. Contact us for details.</div>
+          </div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">
+            Can I use a gift card to pay for my booking?
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="faq-answer">
+            <div class="faq-answer__inner">Absolutely. Spa 4 Cars gift cards can be applied to any service or package. Simply mention your gift card code when we confirm your appointment, or present it at drop-off. Any remaining balance stays on your card for future use.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">Spa <em>4</em> Cars</div>
+          <p class="footer__brand-desc">Luxury automotive detailing, ceramic coatings, paint protection, and window tinting. Your car's favourite spa.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="TikTok">TK</a>
+            <a href="#" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+            <li><a href="gift-cards.html">Gift Cards</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="fleet.html">Fleet &amp; Dealers</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Services</h4>
+          <ul class="footer__links">
+            <li><a href="services.html#complete-detailing">Complete Detailing</a></li>
+            <li><a href="services.html#ceramic">Ceramic Coating</a></li>
+            <li><a href="services.html#window-tinting">Window Tinting</a></li>
+            <li><a href="services.html#interior-detailing">Interior Detailing</a></li>
+            <li><a href="services.html#exterior-detailing">Exterior Detailing</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Contact</h4>
+          <div class="footer__contact-item"><span class="icon">&#9670;</span> New location coming soon</div>
+          <div class="footer__contact-item"><span class="icon">&#9670;</span> (555) SPA-CARS</div>
+          <div class="footer__contact-item"><span class="icon">&#9670;</span> hello@spa4cars.com</div>
+          <div class="footer__contact-item"><span class="icon">&#9670;</span> Mon&ndash;Sat: 8AM&ndash;6PM</div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Spa 4 Cars. All rights reserved.</p>
+        <p>Premium Automotive Detailing &amp; Protection.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="quick-contact">
+    <a href="https://wa.me/15551234567" class="quick-contact__btn quick-contact__btn--whatsapp" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+    <a href="tel:+15551234567" class="quick-contact__btn quick-contact__btn--phone" aria-label="Call">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Services — SPA 4 CARS | Premium Detailing, Ceramic Coating & Window Tinting</title>
+  <meta name="description" content="Explore our full menu of professional auto detailing services — complete detailing, interior & exterior packages, ceramic coating, window tinting, and more. Book online in 60 seconds.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- TICKER -->
+  <div class="ticker">
+    <div class="ticker__track">
+      <span class="ticker__item">Complimentary wax with ceramic coating</span>
+      <span class="ticker__item">Book online in 60 seconds</span>
+      <span class="ticker__item">Open 7 days a week</span>
+      <span class="ticker__item">Certified luxury care</span>
+      <span class="ticker__item">Professional ceramic coatings</span>
+      <span class="ticker__item">Window tinting available</span>
+      <span class="ticker__item">New location coming soon</span>
+      <span class="ticker__item">Gift cards available</span>
+      <span class="ticker__item">Complimentary wax with ceramic coating</span>
+      <span class="ticker__item">Book online in 60 seconds</span>
+      <span class="ticker__item">Open 7 days a week</span>
+      <span class="ticker__item">Certified luxury care</span>
+      <span class="ticker__item">Professional ceramic coatings</span>
+      <span class="ticker__item">Window tinting available</span>
+      <span class="ticker__item">New location coming soon</span>
+      <span class="ticker__item">Gift cards available</span>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="index.html" class="logo">Spa <em>4</em> Cars</a>
+      <nav class="nav">
+        <a href="services.html" class="nav__link active">Services</a>
+        <a href="gallery.html" class="nav__link">Gallery</a>
+        <a href="fleet.html" class="nav__link">Fleet</a>
+        <a href="gift-cards.html" class="nav__link">Gift Cards</a>
+        <a href="about.html" class="nav__link">About</a>
+        <a href="faq.html" class="nav__link">FAQ</a>
+      </nav>
+      <a href="booking.html" class="header__cta">Book Now</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="fleet.html">Fleet</a>
+    <a href="gift-cards.html">Gift Cards</a>
+    <a href="booking.html">Booking</a>
+    <a href="about.html">About</a>
+    <a href="faq.html">FAQ</a>
+  </div>
+
+  <!-- ===== PAGE HERO ===== -->
+  <section class="page-hero">
+    <div class="container">
+      <p class="page-hero__eyebrow">Our Services</p>
+      <h1 class="page-hero__title">Services</h1>
+      <p class="page-hero__subtitle">From a complete interior-exterior detail to ceramic coating and window tinting — every surface receives spa-grade precision and care. Explore our complete menu below.</p>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES OVERVIEW GRID ===== -->
+  <section class="section">
+    <div class="container">
+
+      <!-- Filter Tabs -->
+      <div class="filter-tabs reveal">
+        <button class="filter-tab active" data-filter="all">All</button>
+        <button class="filter-tab" data-filter="detailing">Detailing</button>
+        <button class="filter-tab" data-filter="protection">Protection</button>
+        <button class="filter-tab" data-filter="addons">Add-ons</button>
+      </div>
+
+      <!-- SERVICE 01: Complete Detailing (Interior + Exterior) -->
+      <div class="reveal" id="complete-detailing" data-service-category="detailing" style="margin-bottom: 64px; padding: clamp(32px, 4vw, 56px); border: 1px solid var(--border);">
+        <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+          <span class="service-card__num">01</span>
+          <span class="eyebrow" style="margin: 0;">Detailing</span>
+        </div>
+        <h3 style="font-family: var(--font-serif); font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 400; color: var(--text); margin-bottom: 16px;">Complete Detailing</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 32px; line-height: 1.8; max-width: 640px;">The ultimate top-to-bottom spa session for your vehicle — a full interior and exterior detail that leaves every surface decontaminated, deep cleaned, protected, and pristine.</p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 4vw, 56px);">
+          <div>
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px;">Exterior — What's Included</h4>
+            <ul style="margin-bottom: 28px;">
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Hand wash and dry</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Foam pre-soak</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Bug and tar removal</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Wheel and rim deep cleaning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Tire cleaning and dressing</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Door jamb cleaning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Exterior window cleaning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Paint decontamination (iron remover / clay bar)</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Wax or paint sealant application</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Trim and plastic dressing</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Emblem and badge detailing</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Final exterior inspection</li>
+            </ul>
+
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px;">Interior — What's Included</h4>
+            <ul style="margin-bottom: 28px;">
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Full interior vacuum (seats, carpets, mats, trunk)</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Carpet and floor mat shampoo</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Upholstery cleaning (fabric or leather)</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Leather cleaning and conditioning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Dashboard, console, and panel cleaning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Interior plastic and vinyl conditioning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Air vent cleaning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Door panels and pockets cleaned</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Cup holders and crevices cleaned</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Interior windows and mirrors</li>
+            </ul>
+
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 12px;">Available Add-ons</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.8;">Odor removal · Pet hair removal · Heavy stain removal · Engine bay cleaning · Headlight restoration</p>
+          </div>
+          <div>
+            <div style="background: var(--bg); border: 1px solid var(--border); padding: 24px; margin-bottom: 24px;">
+              <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px;">Who It's For</p>
+              <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.75;">Anyone who wants a full reset — perfect for seasonal deep cleans, pre-sale prep, or simply treating your car to the complete spa experience it deserves.</p>
+            </div>
+
+            <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px;">Pricing</p>
+            <p style="font-family: var(--font-serif); font-size: clamp(1.2rem, 2.5vw, 1.6rem); font-weight: 300; color: var(--text); margin-bottom: 6px;">Contact for Pricing</p>
+            <p style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 32px;">Pricing depends on vehicle size &amp; condition</p>
+
+            <a href="booking.html?service=complete-detail" class="btn btn--fill" style="width: 100%; justify-content: center;"><span>Book Complete Detailing</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SERVICE 02: Interior Detailing Only -->
+      <div class="reveal" id="interior-detailing" data-service-category="detailing" style="margin-bottom: 64px; padding: clamp(32px, 4vw, 56px); border: 1px solid var(--border);">
+        <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+          <span class="service-card__num">02</span>
+          <span class="eyebrow" style="margin: 0;">Detailing</span>
+        </div>
+        <h3 style="font-family: var(--font-serif); font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 400; color: var(--text); margin-bottom: 16px;">Interior Detailing Only</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 32px; line-height: 1.8; max-width: 640px;">A thorough deep clean focused entirely on your vehicle's cabin — from shampooed carpets and conditioned leather to every vent, crevice, and cup holder. A fresh interior, inside out.</p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 4vw, 56px);">
+          <div>
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px;">What's Included</h4>
+            <ul style="margin-bottom: 28px;">
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Full interior vacuum (seats, carpets, mats, trunk)</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Carpet and floor mat shampoo</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Upholstery cleaning (fabric or leather)</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Leather cleaning and conditioning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Dashboard, console, and panel cleaning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Interior plastic and vinyl conditioning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Air vent cleaning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Door panels and pockets cleaned</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Cup holders and crevices cleaned</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Interior windows and mirrors</li>
+            </ul>
+
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 12px;">Please Note</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.8;">Odor removal is not included and is available as an add-on.</p>
+          </div>
+          <div>
+            <div style="background: var(--bg); border: 1px solid var(--border); padding: 24px; margin-bottom: 24px;">
+              <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px;">Who It's For</p>
+              <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.75;">Drivers whose exterior is in good shape but whose cabin needs a thorough refresh — ideal for daily drivers, families, and pet owners.</p>
+            </div>
+
+            <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px;">Pricing</p>
+            <p style="font-family: var(--font-serif); font-size: clamp(1.2rem, 2.5vw, 1.6rem); font-weight: 300; color: var(--text); margin-bottom: 6px;">Contact for Pricing</p>
+            <p style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 32px;">Pricing depends on vehicle size &amp; condition</p>
+
+            <a href="booking.html?service=interior-detail" class="btn btn--fill" style="width: 100%; justify-content: center;"><span>Book Interior Detailing</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SERVICE 03: Exterior Detailing Only -->
+      <div class="reveal" id="exterior-detailing" data-service-category="detailing" style="margin-bottom: 64px; padding: clamp(32px, 4vw, 56px); border: 1px solid var(--border);">
+        <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+          <span class="service-card__num">03</span>
+          <span class="eyebrow" style="margin: 0;">Detailing</span>
+        </div>
+        <h3 style="font-family: var(--font-serif); font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 400; color: var(--text); margin-bottom: 16px;">Exterior Detailing Only</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 32px; line-height: 1.8; max-width: 640px;">A comprehensive exterior treatment — from hand wash and decontamination to wax sealant and trim dressing. Every panel, wheel, and badge gets detailed attention for a showroom-ready finish.</p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 4vw, 56px);">
+          <div>
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px;">What's Included</h4>
+            <ul style="margin-bottom: 28px;">
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Hand wash and dry</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Foam pre-soak</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Bug and tar removal</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Wheel and rim deep cleaning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Tire cleaning and dressing</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Door jamb cleaning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Exterior window cleaning</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Paint decontamination (iron remover / clay bar)</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Wax or paint sealant application</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Trim and plastic dressing</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Emblem and badge detailing</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Final exterior inspection</li>
+            </ul>
+
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 12px;">Available Add-ons</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.8;">Engine bay cleaning · Headlight restoration · Wheel and tire detailing upgrade</p>
+          </div>
+          <div>
+            <div style="background: var(--bg); border: 1px solid var(--border); padding: 24px; margin-bottom: 24px;">
+              <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px;">Who It's For</p>
+              <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.75;">Anyone who wants a spotless, protected exterior — perfect as a regular maintenance detail or to get your car looking its best for a special occasion.</p>
+            </div>
+
+            <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px;">Pricing</p>
+            <p style="font-family: var(--font-serif); font-size: clamp(1.2rem, 2.5vw, 1.6rem); font-weight: 300; color: var(--text); margin-bottom: 6px;">Contact for Pricing</p>
+            <p style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 32px;">Pricing depends on vehicle size &amp; condition</p>
+
+            <a href="booking.html?service=exterior-detail" class="btn btn--fill" style="width: 100%; justify-content: center;"><span>Book Exterior Detailing</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SERVICE 04: Ceramic Coating -->
+      <div class="reveal" id="ceramic" data-service-category="protection" style="margin-bottom: 64px; padding: clamp(32px, 4vw, 56px); border: 1px solid var(--border);">
+        <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+          <span class="service-card__num">04</span>
+          <span class="eyebrow" style="margin: 0;">Protection</span>
+        </div>
+        <h3 style="font-family: var(--font-serif); font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 400; color: var(--text); margin-bottom: 16px;">Ceramic Coating</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 32px; line-height: 1.8; max-width: 640px;">Professional-grade ceramic coating that creates a durable, hydrophobic barrier over your paint. Enjoy a high-gloss finish, UV resistance, and long-term protection that makes water bead and dirt slide off effortlessly.</p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 4vw, 56px);">
+          <div>
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px;">What's Included</h4>
+            <ul style="margin-bottom: 28px;">
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Professional ceramic coating application</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Long-term paint protection</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> High-gloss finish</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> UV and chemical resistance</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Hydrophobic (water-repellent) properties</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Available in multiple protection levels</li>
+            </ul>
+
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 12px;">Available Add-ons</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.8;">Wheel ceramic coating · Glass coating · Interior ceramic protection</p>
+          </div>
+          <div>
+            <div style="background: var(--bg); border: 1px solid var(--border); padding: 24px; margin-bottom: 24px;">
+              <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px;">Who It's For</p>
+              <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.75;">Car lovers who want long-lasting protection and an easy-to-clean, always-glossy finish. Ideal for new cars and anyone who wants to preserve their paint for years.</p>
+            </div>
+
+            <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px;">Pricing</p>
+            <p style="font-family: var(--font-serif); font-size: clamp(1.2rem, 2.5vw, 1.6rem); font-weight: 300; color: var(--text); margin-bottom: 6px;">Contact for Pricing</p>
+            <p style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 32px;">Pricing depends on vehicle size &amp; protection level</p>
+
+            <a href="booking.html?service=ceramic" class="btn btn--fill" style="width: 100%; justify-content: center;"><span>Book Ceramic Coating</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SERVICE 05: Window Tinting -->
+      <div class="reveal" id="window-tinting" data-service-category="protection" style="margin-bottom: 64px; padding: clamp(32px, 4vw, 56px); border: 1px solid var(--border);">
+        <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+          <span class="service-card__num">05</span>
+          <span class="eyebrow" style="margin: 0;">Protection</span>
+        </div>
+        <h3 style="font-family: var(--font-serif); font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 400; color: var(--text); margin-bottom: 16px;">Window Tinting</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 32px; line-height: 1.8; max-width: 640px;">Professional window tint installation that blocks heat and UV rays, protects your interior from sun damage, and gives your vehicle a sleek, polished look — with multiple tint shades available and full compliance with local regulations.</p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 4vw, 56px);">
+          <div>
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px;">What's Included</h4>
+            <ul style="margin-bottom: 28px;">
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Professional window tint installation</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Heat and UV rejection</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Interior protection from sun damage</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Increased privacy</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Multiple tint shades available</li>
+              <li style="padding: 7px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Compliance with local regulations</li>
+            </ul>
+
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 12px;">Available Add-ons</h4>
+            <p style="font-size: 0.82rem; color: var(--text-muted); line-height: 1.8;">Windshield tint strip · Sunroof tint · Full front windshield tint</p>
+          </div>
+          <div>
+            <div style="background: var(--bg); border: 1px solid var(--border); padding: 24px; margin-bottom: 24px;">
+              <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px;">Who It's For</p>
+              <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.75;">Anyone wanting privacy, UV protection, and a polished aesthetic. Especially popular with new car owners and luxury vehicles.</p>
+            </div>
+
+            <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px;">Pricing</p>
+            <p style="font-family: var(--font-serif); font-size: clamp(1.2rem, 2.5vw, 1.6rem); font-weight: 300; color: var(--text); margin-bottom: 6px;">Contact for Pricing</p>
+            <p style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 32px;">Pricing varies by vehicle &amp; tint shade</p>
+
+            <a href="booking.html?service=tint" class="btn btn--fill" style="width: 100%; justify-content: center;"><span>Book Window Tinting</span></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ADD-ONS SECTION -->
+      <div class="reveal" id="addons" data-service-category="addons" style="margin-bottom: 0; padding: clamp(32px, 4vw, 56px); border: 1px solid var(--border);">
+        <div style="display: flex; align-items: center; gap: 16px; margin-bottom: 24px;">
+          <span class="service-card__num">+</span>
+          <span class="eyebrow" style="margin: 0;">Add-ons</span>
+        </div>
+        <h3 style="font-family: var(--font-serif); font-size: clamp(1.6rem, 3vw, 2.4rem); font-weight: 400; color: var(--text); margin-bottom: 16px;">Additional &amp; Optional Services</h3>
+        <p style="color: var(--text-secondary); margin-bottom: 32px; line-height: 1.8; max-width: 640px;">Enhance any detailing package with these extra-charge services. Each add-on is available on top of our core detailing, coating, and tinting services.</p>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: clamp(32px, 4vw, 56px);">
+          <div>
+            <h4 style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 16px;">Available Add-on Services</h4>
+            <ul style="margin-bottom: 28px;">
+              <li style="padding: 10px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--border);"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Odor removal / deodorizing</li>
+              <li style="padding: 10px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--border);"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Pet hair removal</li>
+              <li style="padding: 10px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--border);"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Heavy stain removal</li>
+              <li style="padding: 10px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--border);"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Engine bay cleaning</li>
+              <li style="padding: 10px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--border);"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Headlight restoration</li>
+              <li style="padding: 10px 0; color: var(--text-secondary); font-size: 0.85rem; line-height: 1.7; display: flex; align-items: center; gap: 10px;"><span style="color: var(--gold); font-size: 0.75rem;">—</span> Wheel and tire detailing upgrade</li>
+            </ul>
+          </div>
+          <div>
+            <div style="background: var(--bg); border: 1px solid var(--border); padding: 24px; margin-bottom: 24px;">
+              <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.25em; text-transform: uppercase; color: var(--gold); margin-bottom: 10px;">How Add-ons Work</p>
+              <p style="color: var(--text-secondary); font-size: 0.85rem; line-height: 1.75;">Add-on services are available at an extra charge alongside any of our core detailing packages. Simply mention them when booking or ask your detailer on the day of service.</p>
+            </div>
+
+            <p style="font-size: 0.6rem; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: var(--text-muted); margin-bottom: 6px;">Pricing</p>
+            <p style="font-family: var(--font-serif); font-size: clamp(1.2rem, 2.5vw, 1.6rem); font-weight: 300; color: var(--text); margin-bottom: 6px;">Contact for Pricing</p>
+            <p style="font-size: 0.72rem; color: var(--text-muted); margin-bottom: 32px;">Pricing varies by service &amp; vehicle condition</p>
+
+            <a href="booking.html" class="btn btn--fill" style="width: 100%; justify-content: center;"><span>Book with Add-ons</span></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== NOT SURE CTA ===== -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="section__header section__header--center reveal" style="margin-bottom: 0;">
+        <span class="eyebrow" style="justify-content: center;">Need Help Choosing?</span>
+        <h2 class="section__title" style="margin-bottom: 20px;">Not sure what you need?</h2>
+        <p class="section__subtitle" style="text-align: center; margin: 0 auto 40px;">Tell us about your vehicle and we'll recommend the perfect service or package — it takes less than a minute.</p>
+        <div style="display: flex; gap: 16px; justify-content: center; flex-wrap: wrap;">
+          <a href="booking.html" class="btn btn--white"><span>Book a Consultation</span></a>
+          <a href="faq.html" class="btn btn--ghost" style="color: rgba(255,255,255,0.6);">
+            <span>Read Our FAQ</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <div class="footer__brand-name">Spa <em>4</em> Cars</div>
+          <p class="footer__brand-desc">Luxury automotive detailing, ceramic coatings, window tinting, and professional car care. Your car's favourite spa.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="TikTok">TK</a>
+            <a href="#" aria-label="YouTube">YT</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Quick Links</h4>
+          <ul class="footer__links">
+            <li><a href="services.html">Services</a></li>
+            <li><a href="booking.html">Book Now</a></li>
+            <li><a href="gift-cards.html">Gift Cards</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="fleet.html">Fleet &amp; Dealers</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Services</h4>
+          <ul class="footer__links">
+            <li><a href="services.html#complete-detailing">Complete Detailing</a></li>
+            <li><a href="services.html#interior-detailing">Interior Detailing</a></li>
+            <li><a href="services.html#exterior-detailing">Exterior Detailing</a></li>
+            <li><a href="services.html#ceramic">Ceramic Coating</a></li>
+            <li><a href="services.html#window-tinting">Window Tinting</a></li>
+            <li><a href="services.html#addons">Add-on Services</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer__col-title">Contact</h4>
+          <div class="footer__contact-item"><span class="icon">&#9670;</span> New location coming soon</div>
+          <div class="footer__contact-item"><span class="icon">&#9670;</span> (555) SPA-CARS</div>
+          <div class="footer__contact-item"><span class="icon">&#9670;</span> hello@spa4cars.com</div>
+          <div class="footer__contact-item"><span class="icon">&#9670;</span> Mon&ndash;Sat: 8AM&ndash;6PM</div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 Spa 4 Cars. All rights reserved.</p>
+        <p>Premium Automotive Detailing &amp; Protection.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="quick-contact">
+    <a href="https://wa.me/15551234567" class="quick-contact__btn quick-contact__btn--whatsapp" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+    </a>
+    <a href="tel:+15551234567" class="quick-contact__btn quick-contact__btn--phone" aria-label="Call">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+    </a>
+  </div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
